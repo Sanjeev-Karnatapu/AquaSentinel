@@ -1,0 +1,27 @@
+report/*.html
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Private university and internal review materials
+guidelines and templates/
+report/review2/
+report/review3/
+email_side_by_side.png
+Screenshot 2026-10-25 152230.png
+
+# Outdated and internal project documentation
+EXPLAINER.md
+STATUS.md
+aquasentinel_build_spec (1).md
+
+# Internal review document generators
+scripts/make_review2_*.py
+scripts/make_review3_*.py
+scripts/make_novelty_pdf.py
+scripts/make_pipeline_pdf.py
+scripts/results_source.py
